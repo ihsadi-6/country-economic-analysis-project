@@ -10,7 +10,7 @@ Everything is in one notebook: country_wealth_project.ipynb
 
 * **Codebench / Jupyter / Google Colab:** open country_wealth_project.ipynb and Run All.
 
-**Data access:** the raw World Bank data is included in data/raw/. If that
+Data access: the raw World Bank data is included in data/raw/. If that
 folder is missing, the first code cell downloads it automatically from the
 World Bank API.
 
